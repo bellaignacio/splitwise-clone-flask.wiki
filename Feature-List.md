@@ -11,13 +11,14 @@
 * Logged in users can add friends.
 * Logged in users can remove friends.
 * Logged in users can view all their friends in the Navigation.
+* Logged in users can view indivudal friends on each Friend Page.
 
 ## 3. Expenses (Full CRUD)
 
 * Logged in users can add an expense.
 * Logged in users can edit and delete their own expenses (expenses that they added).
 * Logged in users can view their settled and unsettled expenses in the All Expenses Page.
-* Logged in users can view their unsettled expenses in each Friend page.
+* Logged in users can view their unsettled expenses in each Friend Page.
 
 ## 4. Bills (Partial CRUD)
 
