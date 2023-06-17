@@ -1,1 +1,1 @@
-Welcome to the splitwise-clone-flask wiki!
+SplitSmart, a Splitwise clone, is a website for users to keep track of their shared expenses and balances with housemates, trips, groups, friends, and family.
