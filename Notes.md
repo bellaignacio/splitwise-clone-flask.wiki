@@ -30,7 +30,9 @@ Updating a comment updates the row in comments table
 Deleting a comment deletes the row in comments table
 
 Creating a bill happens automatically, when a friendship is created, two rows in friendships table are created with bill defaulted to 0
+
 Updating a bill happens automatically, when an expense is added, updated, or deleted, two rows in friendships table are updated (one goes UP, other goes DOWN)
+
 "Deleting" a bill happens when a user settles up (can only settle a bill that is POSITIVE, and in whole)
 > Settling up creates a row in payments table
 > Updates the rows in expenses table (is_settled)
