@@ -38,4 +38,4 @@
 * Fake Checkout
 * Logged in users can edit expenses they did not add but are a part of.
 * Bot comments are automatically created when an expense is updated.
-* Split Calculator (to customize split congifuration of expense)
+* Split Calculator (to customize split configuration of expense)
