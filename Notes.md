@@ -10,6 +10,7 @@ Removing a friend deletes two rows in friendships table
 * deletes the rows in payments table? do we want to keep history or clear it?
 
 a POSITIVE BILL from user 1 to friend 2 = user 1 owes friend 2
+
 a NEGATIVE BILL from user 1 to friend 2 = friend 2 owes user 1
 
 Adding an expense creates a new row in expenses table
