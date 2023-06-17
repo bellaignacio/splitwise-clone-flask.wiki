@@ -80,7 +80,7 @@
 
 ### Updating Expenses
 
-* As a logged in user, I want to be able to update the description, particpants and/or amount of an expense
+* As a logged in user, I want to be able to update the description, participants and/or amount of an expense
   * When I'm on the `/expenses/all`, or `/friends/:id` pages:
     * I can click on a unsettled expense to click on "Edit expense", and view an Edit Expense modal with a clearly laid out form
     * I can change the list of participants, description, and amount
@@ -131,4 +131,4 @@
 
 * As a logged in user, I want to be able to delete my comments of an expense.
   * When I'm on the `/expenses/all`, or `/friends/:id` pages:
-    * I can click on an expense to view all of its comments and click the red X button to permanantly delete a comment.
+    * I can click on an expense to view all of its comments and click the red X button to permanently delete a comment.
