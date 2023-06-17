@@ -25,26 +25,13 @@
 * `user_id` references `users` table
 * `friend_id` references `users` table
 
-## `bills`
-
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| id           | integer   | not null, primary key |
-| friendship_id| integer   | not null, foreign key |
-| amount_due   | decimal   | not null              |
-| is_settled   | boolean   | not null              |
-| created_at   | datetime  | not null              |
-| updated_at   | datetime  | not null              |
-
-* `friendship_id` references `friendship` table
-
 ## `expenses`
 
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
 | description  | string(50)| not null              |
-| total_amount | decimal   | not null              |
+| amount       | decimal   | not null              |
 | creator_id   | integer   | not null, foreign key |
 | is_settled   | boolean   | not null              |
 | created_at   | datetime  | not null              |
@@ -65,7 +52,19 @@
 | updated_at    | datetime  | not null              |
 
 * `expense_id` references `expenses` table
-* `friendship_id` references `friendship` table
+* `friendship_id` references `friendships` table
+
+## `payments`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| friendship_id | integer   | not null, foreign key |
+| amount        | decimal   | not null              |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
+
+* `friendship_id` references `friendships` table
 
 ## `comments`
 
