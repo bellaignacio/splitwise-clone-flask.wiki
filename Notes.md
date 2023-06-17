@@ -41,7 +41,6 @@ Updating a bill happens automatically, when an expense is added, updated, or del
 "Deleting" a bill happens when a user settles up (can only settle a bill that is POSITIVE, and in whole)
 * two rows in friendships table are updated to 0
 * Settling up creates a row in payments table (to keep history)
-* Updates the rows in expenses table (is_settled)
 * Updates the rows in expense_participants table (is_settled)
 
 
