@@ -95,6 +95,7 @@
     * I can click the red X button to permanently delete an expense.
 
 ## Bills
+
 ### Viewing Bills
 
 * As a logged in user, I want to be able to see all of my bills.
@@ -126,7 +127,6 @@
     * I can change the comment.
   * When I enter invalid data on the form:
     * I would like the website to inform me of the validations I failed to pass, and reset the form to the original data.
-
 
 ### Deleting Comments
 
