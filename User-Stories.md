@@ -29,7 +29,6 @@
 * As a logged in user, I want to log out via an easy to find log out button inside the profile button's dropdown menu.
   * When I'm on any page:
     * I can log out of my account and be redirected to the About Page for SplitSmart.
-    * So that I can easily log out to keep my information secure.
 
 ## Friends
 
