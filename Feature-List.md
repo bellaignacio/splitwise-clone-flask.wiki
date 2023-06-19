@@ -10,8 +10,8 @@
 
 * Logged in users can add friends.
 * Logged in users can remove friends.
-* Logged in users can view all their friends in the Navigation.
-* Logged in users can view indivudal friends on each Friend Page.
+* Logged in users can view all their friends in the Navigation Bar.
+* Logged in users can view individual friends in each Friend Page.
 
 ## 3. Expenses (Full CRUD)
 
