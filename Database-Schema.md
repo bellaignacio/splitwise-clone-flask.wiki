@@ -19,6 +19,7 @@
 | user_id     | integer   | not null, foreign key |
 | friend_id   | integer   | not null, foreign key |
 | bill        | decimal   | not null              |
+| is_active   | boolean   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
