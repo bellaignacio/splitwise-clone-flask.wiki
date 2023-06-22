@@ -1,54 +1,48 @@
 # Users
 *  A new user can sign up for an account. After successful registration, a session is established.
-    * POST /api/users/signup
+    * `POST /api/users/signup`
 * An existing user can log in to their account, establishing a session.
-    * POST /api/users/login
-* A user can try the application as a guest, logged in as a demo user.
-  * POST /api/users/demo
+    * `POST /api/users/login`
 * A logged-in user can log out, ending the session.
-  * POST /api/users/logout
-
-
+    * `POST /api/users/logout`
 
 # Friends
-* A logged-in user can add another user as a friend, updating their friend list dynamically.
-  * POST /api/friends/:id
-* A logged-in user can remove a user from their friend list, updating the friend list dynamically.
-  * DELETE /api/friends/:id
-* A logged-in user can fetch their friend list without causing a page refresh.
-  * GET /api/friends
+* A user can create a new friendship.
+  * `POST /api/friendships/:user_id`
+* A user can view friendship
+  * `GET /api/friendships/:id`
+* A user can get a list of all their friendships.
+  * `GET /api/friendships`
+* A user can update a friendship status or bill.
+  * `PUT /api/friendships/:id`
 
 
 # Expenses
-* A logged-in user can create a new expense, which is added to the database without causing a page refresh.
-  * POST /api/expenses - Create new expense
-* A logged-in user can fetch all their expenses from the database without causing a page refresh.
-  * GET /api/expenses - Fetch all expenses
-* A logged-in user can fetch a specific expense without causing a page refresh.
-  * GET /api/expenses/:id - Fetch specific expense
-* A logged-in user can update a specific expense. The updated expense details are reflected in the database without causing a page refresh.
-  * PUT /api/expenses/:id - Update specific expense
-* A logged-in user can delete a specific expense, removing it from the database without causing a page refresh.
-  * DELETE /api/expenses/:id - Delete specific expense
+* A user can create a new expense.
+  * `POST /api/expenses`
+* A user can get a list of all their expenses.
+  * `GET /api/expenses`
+* A user can get a expense details
+  * `GET /api/expenses/:id`
+* A user can update an expense.
+  * `PUT /api/expenses/:id`
+* A user can delete an expense.
+  * `DELETE /api/expenses/:id`
 
-
-# Bills
-* A logged-in user can fetch all their bills without causing a page refresh.
-  * GET /api/bills - Fetch all bills
-* A logged-in user can fetch details of a specific bill without causing a page refresh.
-  * GET /api/bills/:id - Fetch specific bill
-* A logged-in user can update the details of a specific bill. The updated details are reflected in the database without causing a page refresh.
-  * PUT /api/bills/:id - Update specific bill
-
+# Payments
+* A user can create a new payment.
+  * `POST /api/payments`
+* A user can get a list of all their payments.
+  * `GET /api/payments`
+* A user can delete a payment.
+  * `DELETE /api/payments/:id`
 
 # Comments
-* A logged-in user can add a comment to an expense. The comment is added to the database without causing a page refresh.
-  * POST /api/comments - Create new comment
-* A logged-in user can fetch all comments related to their expenses without causing a page refresh.
-  * GET /api/comments - Fetch all comments
-* A logged-in user can fetch a specific comment without causing a page refresh.
-  * GET /api/comments/:id - Fetch specific comment
-* A logged-in user can update a specific comment. The updated comment is reflected in the database without causing a page refresh.
-  * PUT /api/comments/:id - Update specific comment
-* A logged-in user can delete a specific comment, removing it from the database without causing a page refresh.
-  * DELETE /api/comments/:id - Delete specific comment
+* A user can add a comment to an expense.
+  * `POST /api/comments`
+* A user can get a list of all comments for an expense.
+  * `GET /api/comments/:expense_id`
+* A user can update their comment.
+  * `PUT /api/comments/:id`
+* A user can delete their comment.
+  * `DELETE /api/comments/:id`
