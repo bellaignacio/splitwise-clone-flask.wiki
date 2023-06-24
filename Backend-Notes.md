@@ -1,5 +1,3 @@
-**What happens when you create? update? delete?**
-
 Signing up creates a new row in users table
 
 Adding a friend creates two new rows in friendships table (can only add friend with existing row in users table)
