@@ -47,7 +47,7 @@ Main Content =>
 * Pay friends back
   * Settle up with a friend and record any cash or online payment.
 
-## Login
+### Login
 
 Top Header =>
 * SplitSmart logo and title (most left)
@@ -61,7 +61,7 @@ Login Form =>
 * Password
 * Log in button
 
-## Signup
+### Signup
 
 SplitSmart Logo =>
 * click redirects to About SplitSmart page
