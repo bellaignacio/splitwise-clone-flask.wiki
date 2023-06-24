@@ -1,4 +1,4 @@
-ON EVERY PAGE
+### ON EVERY PAGE
 
 Top Header =>
 * SplitSmart logo and title (most left)
