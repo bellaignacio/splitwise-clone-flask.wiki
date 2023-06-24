@@ -86,7 +86,7 @@
 * You Are Owed list (right, Friendships where user_id is self, bill amounts are < 0)
   * friend name - "owes you {Friendship.bill}"
 
-### All Expenses
+### All Expenses `/all`
 
 **Main Content** =>
 * in chronological order (most recent on top)
