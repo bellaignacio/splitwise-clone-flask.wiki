@@ -1,6 +1,6 @@
 ### About SplitSmart (as logged out user)
 
-Top Header =>
+*Top Header* =>
 * SplitSmart logo and title (most left)
   * click redirects to About SplitSmart page
 * Log in button and Sign up button (most right)
