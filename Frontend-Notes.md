@@ -31,8 +31,8 @@
 **Login Form** =>
 * Email address
 * Password
-* Log in button
-* Demo user button
+* Log in button - click redirects to Dashboard page
+* Demo user button - click redirects to Dashboard page
 
 ### Signup `/signup`
 
@@ -44,7 +44,7 @@
 * Email address
 * Phone number
 * Password
-* Sign me up! button
+* Sign me up! button - click redirects to Dashboard page
 
 ### On Every Page (as logged in user)
 
@@ -83,35 +83,41 @@
   * you are owed (combine all negative bills where Friendship.user_id is self)
 * You Owe list (left, Friendships where user_id is self, bill amounts are > 0)
   * friend name - "you owe {Friendship.bill}"
+  * click redirects to individual Friend page
 * You Are Owed list (right, Friendships where user_id is self, bill amounts are < 0)
   * friend name - "owes you {Friendship.bill}"
+  * click redirects to individual Friend page
 
 ### All Expenses `/all`
 
 **Main Content** =>
 * in chronological order (most recent on top)
-* Expenses - click expands Expense Details section
+* Expense headers - click expands Expense Details section
   * expenses user created with 1 person: {date} {receipt-img} {description} you paid: {amount} you lent {friend}: {amount - amount_due}
   * expenses user created with 2+ people: {date} {receipt-img} {description} you paid: {amount} you lent: {amount - amount_due} 
   * expenses user gets charged: {date} {receipt-img} {description} {friend} paid: {amount} {friend} lent you: {amount_due}
-* Payments - click expands Payment Details section
+  * red X on hover - click opens Delete Expense modal
+* Payment headers - click expands Payment Details section
   * user makes payment: {dollar-img} {name} paid {friend} {amount}
   * user receives payment: {dollar-img} {friend} paid {name} {amount}
+  * red X on hover - click opens Delete Payment modal
 
 ### Expense Details section
 
-**Header** =>
+**Subheader** =>
 
 **Comments** =>
 
 ### Payment Details section
 
-**Header** =>
+**Subheader** =>
 
 ### Friend `/friends/:id`
 ### Add Friend modal
 ### Delete Friend modal
 ### Add Expense modal
+### Delete Expense modal
 ### Settle Up modal
+### Delete Payment modal
 
 
