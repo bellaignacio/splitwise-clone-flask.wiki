@@ -20,9 +20,13 @@
 # Expenses
 * A user can create a new expense.
   * `POST /api/expenses`
-* A user can get a list of all their expenses.
+* A user can get a list of all their created expenses.
   * `GET /api/expenses`
-* A user can get a expense details
+* A user can get a list of all their unsettled expenses.
+  * `GET /api/expenses/unsettled`
+* A user can get a list of all their settled expenses.
+  * `GET /api/expenses/settled`
+* A user can get an expense's details
   * `GET /api/expenses/:id`
 * A user can update an expense.
   * `PUT /api/expenses/:id`
