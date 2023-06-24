@@ -1,32 +1,4 @@
-### ON EVERY PAGE (AS LOGGED IN USER)
-
-Top Header =>
-* SplitSmart logo and title (most left)
-  * click redirects to Dashboard page
-* Profile button and collapsible dropdown menu (most right)
-  * Your Account - click redirects to User Info page
-  * Logout - click redirects to About SplitSmartpage
-
-Left-Side Navigation Bar =>
-* Dashboard - click redirects to Dashboard page
-* All Expenses - click redirects to All Expenses page
-* Friends list
-  * + add button - click opens Add Friend modal
-  * each Friend icon and name - click redirects to individual Friend page
-
-Right-Side Summary Bar =>
-* on All Expenses page
-  * Total Balance (what you are owed or owe in TOTAL)
-* on Friend pages
-  * Total Balance (what you are owed or owe by THIS FRIEND)
-  * Remove this friend button - click opens Delete Friend modal
-
-Main Content Header=>
-* Title (page title or friend name)
-* Add an expense button - click opens Add Expense modal
-* Settle up button - click opens Settle Up modal
-
-### About SplitSmart (AS LOGGED OUT USER)
+### About SplitSmart (as logged out user)
 
 Top Header =>
 * SplitSmart logo and title (most left)
@@ -60,6 +32,7 @@ Login Form =>
 * Email address
 * Password
 * Log in button
+* Demo user button
 
 ### Signup
 
@@ -73,8 +46,44 @@ Signup Form =>
 * Password
 * Sign me up! button
 
-### User Info 
+### On Every Page (as logged in user)
+
+Top Header =>
+* SplitSmart logo and title (most left)
+  * click redirects to Dashboard page
+* Profile button and collapsible dropdown menu (most right)
+  * Your Account - click redirects to User Info page
+  * Logout - click redirects to About SplitSmartpage
+
+Left-Side Navigation Bar =>
+* Dashboard - click redirects to Dashboard page
+* All Expenses - click redirects to All Expenses page
+* Friends list
+  * + add button - click opens Add Friend modal
+  * each Friend icon and name - click redirects to individual Friend page
+
+Right-Side Summary Bar =>
+* on All Expenses page
+  * Total Balance (what you are owed or owe in TOTAL)
+* on Friend pages
+  * Total Balance (what you are owed or owe by THIS FRIEND)
+  * Remove this friend button - click opens Delete Friend modal
+
+Main Content Header =>
+* Title (page title or friend name)
+* Add an expense button - click opens Add Expense modal
+* Settle up button - click opens Settle Up modal
+ 
 ### Dashboard
+
+Main Content =>
+* below header
+  * total balance
+  * you owe
+  * you are owed
+*
+
+### User Info
 ### All Expenses
 ### Friend
 ### Add Friend modal
