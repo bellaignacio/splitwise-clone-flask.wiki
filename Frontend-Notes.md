@@ -64,9 +64,9 @@
 
 **Right-Side Summary Bar** =>
 * on All Expenses page
-  * Total Balance (what you are owed or owe in TOTAL)
+  * Total Balance (what you are owed or owe in TOTAL, sum up all friendship bills)
 * on Friend pages
-  * Total Balance (what you are owed or owe by THIS FRIEND)
+  * Total Balance (what you are owed or owe by THIS FRIEND, look at friendship row)
   * Remove this friend button - click opens Delete Friend modal
 
 **Main Content Header** =>
@@ -78,9 +78,9 @@
 
 **Main Content** =>
 * subheader
-  * total balance
-  * you owe
-  * you are owed
+  * total balance (combine all bills where Friendship.user_id is self)
+  * you owe (combine all positive bills where Friendship.user_id is self)
+  * you are owed (combine all negative bills where Friendship.user_id is self)
 * You Owe list (left, Friendships where user_id is self, bill amounts are > 0)
   * friend name - "you owe {Friendship.bill}"
 * You Are Owed list (right, Friendships where user_id is self, bill amounts are < 0)
@@ -90,15 +90,17 @@
 
 **Main Content** =>
 * in chronological order (most recent on top)
-* expenses
-  * expenses user created with 1 person: {date} {receipt-img} {description} you paid: {amount} you lent {friend}: {amount_due}
+* expenses - click expands Expense Details
+  * expenses user created with 1 person: {date} {receipt-img} {description} you paid: {amount} you lent {friend}: {amount - amount_due}
   * expenses user created with 2+ people: {date} {receipt-img} {description} you paid: {amount} you lent: {amount - amount_due} 
   * expenses user gets charged: {date} {receipt-img} {description} {friend} paid: {amount} {friend} lent you: {amount_due}
-* payments
-  * user makes payment: {dollar-img} {name} paid {friend} {bill}
-  * user receives payment: {dollar-img} {friend} paid {name} {bill}
+* payments - click expands Payment Details
+  * user makes payment: {dollar-img} {name} paid {friend} {amount}
+  * user receives payment: {dollar-img} {friend} paid {name} {amount}
 
-### Friend
+### Expense Details
+### Payment Details
+### Friend `/friends/:id`
 ### Add Friend modal
 ### Delete Friend modal
 ### Add Expense modal
