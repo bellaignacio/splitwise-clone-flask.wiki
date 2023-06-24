@@ -1,13 +1,13 @@
-### About SplitSmart (as logged out user)
+### About SplitSmart (as logged out user) `/`
 
-*Top Header* =>
+**Top Header** =>
 * SplitSmart logo and title (most left)
   * click redirects to About SplitSmart page
 * Log in button and Sign up button (most right)
   * Log in - click redirects to Login page
   * Sign up - click redirects to Signup page
 
-Main Content =>
+**Main Content** =>
 * dynamic "slideshow"
   * Less stress when sharing expenses with ... [on trips, with housemates, with your partner, with anyone].
 * Track balances
@@ -19,27 +19,27 @@ Main Content =>
 * Pay friends back
   * Settle up with a friend and record any cash or online payment.
 
-### Login
+### Login `/login`
 
-Top Header =>
+**Top Header** =>
 * SplitSmart logo and title (most left)
   * click redirects to About SplitSmart page
 * Log in button and Sign up button (most right)
   * Log in - click redirects to Login page
   * Sign up - click redirects to Signup page
 
-Login Form =>
+**Login Form** =>
 * Email address
 * Password
 * Log in button
 * Demo user button
 
-### Signup
+### Signup `/signup`
 
-SplitSmart Logo =>
+**SplitSmart Logo** =>
 * click redirects to About SplitSmart page
 
-Signup Form =>
+**Signup Form** =>
 * Name
 * Email address
 * Phone number
@@ -48,43 +48,56 @@ Signup Form =>
 
 ### On Every Page (as logged in user)
 
-Top Header =>
+**Top Header** =>
 * SplitSmart logo and title (most left)
   * click redirects to Dashboard page
 * Profile button and collapsible dropdown menu (most right)
-  * Your Account - click redirects to User Info page
-  * Logout - click redirects to About SplitSmartpage
+  * Hello, {name}!
+  * Logout - click redirects to About SplitSmart page
 
-Left-Side Navigation Bar =>
+**Left-Side Navigation Bar** =>
 * Dashboard - click redirects to Dashboard page
 * All Expenses - click redirects to All Expenses page
 * Friends list
   * + add button - click opens Add Friend modal
   * each Friend icon and name - click redirects to individual Friend page
 
-Right-Side Summary Bar =>
+**Right-Side Summary Bar** =>
 * on All Expenses page
   * Total Balance (what you are owed or owe in TOTAL)
 * on Friend pages
   * Total Balance (what you are owed or owe by THIS FRIEND)
   * Remove this friend button - click opens Delete Friend modal
 
-Main Content Header =>
+**Main Content Header** =>
 * Title (page title or friend name)
 * Add an expense button - click opens Add Expense modal
 * Settle up button - click opens Settle Up modal
  
-### Dashboard
+### Dashboard `/dashboard`
 
-Main Content =>
-* below header
+**Main Content** =>
+* subheader
   * total balance
   * you owe
   * you are owed
-*
+* You Owe list (left, Friendships where user_id is self, bill amounts are > 0)
+  * friend name - "you owe {Friendship.bill}"
+* You Are Owed list (right, Friendships where user_id is self, bill amounts are < 0)
+  * friend name - "owes you {Friendship.bill}"
 
-### User Info
 ### All Expenses
+
+**Main Content** =>
+* in chronological order (most recent on top)
+* expenses
+  * expenses user created with 1 person: {date} {receipt-img} {description} you paid: {amount} you lent {friend}: {amount_due}
+  * expenses user created with 2+ people: {date} {receipt-img} {description} you paid: {amount} you lent: {amount - amount_due} 
+  * expenses user gets charged: {date} {receipt-img} {description} {friend} paid: {amount} {friend} lent you: {amount_due}
+* payments
+  * user makes payment: {dollar-img} {name} paid {friend} {bill}
+  * user receives payment: {dollar-img} {friend} paid {name} {bill}
+
 ### Friend
 ### Add Friend modal
 ### Delete Friend modal
