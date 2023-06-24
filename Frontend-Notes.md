@@ -104,5 +104,6 @@
 ### Add Friend modal
 ### Delete Friend modal
 ### Add Expense modal
+### Settle Up modal
 
 
