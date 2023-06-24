@@ -90,16 +90,16 @@
 
 **Main Content** =>
 * in chronological order (most recent on top)
-* expenses - click expands Expense Details
+* expenses - click expands Expense Details section
   * expenses user created with 1 person: {date} {receipt-img} {description} you paid: {amount} you lent {friend}: {amount - amount_due}
   * expenses user created with 2+ people: {date} {receipt-img} {description} you paid: {amount} you lent: {amount - amount_due} 
   * expenses user gets charged: {date} {receipt-img} {description} {friend} paid: {amount} {friend} lent you: {amount_due}
-* payments - click expands Payment Details
+* payments - click expands Payment Details section
   * user makes payment: {dollar-img} {name} paid {friend} {amount}
   * user receives payment: {dollar-img} {friend} paid {name} {amount}
 
-### Expense Details
-### Payment Details
+### Expense Details section
+### Payment Details section
 ### Friend `/friends/:id`
 ### Add Friend modal
 ### Delete Friend modal
