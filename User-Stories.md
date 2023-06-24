@@ -7,7 +7,7 @@
     * I would like to be able to enter my name, email address, and preferred password on a clearly laid out form
     * I would like the website to log me in upon successful completion of the signup form
   * When I enter invalid data on the signup form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password)
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my entries
 
 ### Log in
 
@@ -99,7 +99,7 @@
 ### Creating Bills
 
 * As a logged in user, I want to be able to create a bill
-  * A bill gets created whenever I charge or get charged an expense
+  * A bill gets created whenever I add a new friend
 
 ### Viewing Bills
 
@@ -111,7 +111,7 @@
 ### Updating Bills
 
 * As a logged in user, I want to be able to edit a bill
-  * A bill gets updated whenever I charge or get charged an expense, or when an unsettled expense gets updated
+  * A bill gets updated whenever I charge or get charged an expense, or when an expense gets updated
 
 ### Deleting Bills
 
