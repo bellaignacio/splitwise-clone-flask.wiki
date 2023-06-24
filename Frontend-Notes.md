@@ -8,7 +8,7 @@
   * Sign up - click redirects to Signup page
 
 **Main Content** =>
-* dynamic "slideshow"
+* Dynamic "slideshow"
   * Less stress when sharing expenses with ... [on trips, with housemates, with your partner, with anyone].
 * Track balances
   * Keep track of shared expenses, balances, and who owes who.
@@ -77,7 +77,7 @@
 ### Dashboard `/dashboard`
 
 **Main Content** =>
-* subheader
+* Subheader
   * total balance (combine all bills where Friendship.user_id is self)
   * you owe (combine all positive bills where Friendship.user_id is self)
   * you are owed (combine all negative bills where Friendship.user_id is self)
@@ -90,16 +90,24 @@
 
 **Main Content** =>
 * in chronological order (most recent on top)
-* expenses - click expands Expense Details section
+* Expenses - click expands Expense Details section
   * expenses user created with 1 person: {date} {receipt-img} {description} you paid: {amount} you lent {friend}: {amount - amount_due}
   * expenses user created with 2+ people: {date} {receipt-img} {description} you paid: {amount} you lent: {amount - amount_due} 
   * expenses user gets charged: {date} {receipt-img} {description} {friend} paid: {amount} {friend} lent you: {amount_due}
-* payments - click expands Payment Details section
+* Payments - click expands Payment Details section
   * user makes payment: {dollar-img} {name} paid {friend} {amount}
   * user receives payment: {dollar-img} {friend} paid {name} {amount}
 
 ### Expense Details section
+
+**Header** =>
+
+**Comments** =>
+
 ### Payment Details section
+
+**Header** =>
+
 ### Friend `/friends/:id`
 ### Add Friend modal
 ### Delete Friend modal
