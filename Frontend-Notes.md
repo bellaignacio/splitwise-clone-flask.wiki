@@ -67,7 +67,7 @@
   * Total Balance (what you are owed or owe in TOTAL, sum up all friendship bills)
 * on Friend pages
   * Total Balance (what you are owed or owe by THIS FRIEND, look at friendship row)
-  * Remove this friend button - click opens Delete Friend modal
+  * Remove this friend button - click redirects to Edit Friend page
 
 **Main Content Header** =>
 * Title (page title or friend name)
@@ -91,33 +91,157 @@
 ### All Expenses `/all`
 
 **Main Content** =>
-* in chronological order (most recent on top)
+* in chronological order (most recent on the top)
 * Expense headers - click expands Expense Details section
   * expenses user created with 1 person: {date} {receipt-img} {description} you paid: {amount} you lent {friend}: {amount - amount_due}
   * expenses user created with 2+ people: {date} {receipt-img} {description} you paid: {amount} you lent: {amount - amount_due} 
   * expenses user gets charged: {date} {receipt-img} {description} {friend} paid: {amount} {friend} lent you: {amount_due}
-  * red X on hover - click opens Delete Expense modal
+  * red X on hover - click opens Delete Expense alert
 * Payment headers - click expands Payment Details section
   * user makes payment: {dollar-img} {name} paid {friend} {amount}
   * user receives payment: {dollar-img} {friend} paid {name} {amount}
-  * red X on hover - click opens Delete Payment modal
+  * red X on hover - click opens Delete Payment alert
 
 ### Expense Details section
 
 **Subheader** =>
+* Large receipt-img
+* {description} 
+* {amount} 
+* Added by {creator} on {created_at}
+  * if updated_at does not equal created_at: Last updated by {creator} on {updated_at}
+* Edit expense button - click opens Edit Expense modal
 
-**Comments** =>
+**Main Content** =>
+* Participant information (left)
+  * {creator} paid {amount} and owes {amount_due}
+  * for each participant: {friend} owes {amount_due}
+* Comments (right)
+  * listed chronologically (most recent on the bottom)
+  * {name} {month day} {comment}
+  * red X - click opens Delete Comment alert
+  * text area field to input new comment
+  * Post button
 
 ### Payment Details section
 
 **Subheader** =>
+* Large dollar-img
+* Payment
+* {amount}
+* Added by {creator} on {created_at}
+
+**Main Content** =>
+* Participant information (left)
+  * {user} paid {amount}
+  * {user} received {amount}
 
 ### Friend `/friends/:id`
+
+**Main Content** =>
+* in chronological order (most recent on the top)
+* Expense headers - click expands Expense Details section
+  * expenses user created: {date} {receipt-img} {description} you paid: {amount} you lent {friend}: {amount_due}
+  * expenses user gets charged: {date} {receipt-img} {description} {friend} paid: {amount} {friend} lent you: {amount_due}
+  * red X on hover - click opens Delete Expense alert
+* Payment headers - click expands Payment Details section
+  * user makes payment: {dollar-img} {name} paid {friend} {amount}
+  * user receives payment: {dollar-img} {friend} paid {name} {amount}
+  * red X on hover - click opens Delete Payment alert
+
+### Edit Friend `/friends/:id/edit`
+
+**Header** =>
+* Edit friend info
+* Email address of friend
+
+**Edit Friend Form** =>
+* Some of your expenses with this person also involve other third parties. As a result, deleting this friend will not delete those expenses, and they will still be visible from the "All expenses" screen. However, this friend should be removed from your list of friends successfully.
+* Cancel button - click redirects to Friend page
+* Delete this friend button
+
 ### Add Friend modal
-### Delete Friend modal
+
+**Header** =>
+* SplitSmart logo
+* Invite friends
+
+**Add Friend Form** =>
+* Email address
+* Message (optional)
+* Send invites and add friends button
+* red X on hover - click closes modal
+
+
 ### Add Expense modal
-### Delete Expense modal
+
+**Header** =>
+* Add an expense
+
+**Add Expense Form** =>
+* With you and: {friends selection}
+* Large receipt-img
+* Description
+* Amount
+* Paid by you and split equally. ({amount_due}/person)
+* Cancel button - click closes modal
+* Save button - click closes modal
+
+### Edit Expense modal
+
+**Header** =>
+* Edit expense
+
+**Add Expense Form** =>
+* With you and: {friends selection} - prefilled
+* Large receipt-img
+* Description - prefilled
+* Amount - prefilled
+* Paid by you and split equally. ({amount_due}/person) - prefilled
+* Cancel button - click closes modal
+* Save button - click closes modal
+
 ### Settle Up modal
-### Delete Payment modal
+
+**Header** =>
+* Settle up
+
+**Add Expense Form** =>
+* you paid {friend}
+  * prefilled if on Friend page
+* Amount
+  * amount prefilled if positive bill
+  * amount disabled if negative bill
+* Cancel button - click closes modal
+* Save button - click closes modal
+
+### Delete Expense alert
+
+**Header** =>
+* {url} says
+
+**Delete Expense form** =>
+* Are you sure you want to delete this expense? This will completely remove this expense for ALL people involved, not just you.
+* Cancel button - click closes alert
+* OK button - click closes alert
+### Delete Payment alert
+
+**Header** =>
+* {url} says
+
+**Delete Payment form** =>
+* Are you sure you want to delete this payment?
+* Cancel button - click closes alert
+* OK button - click closes alert
+
+### Delete Comment alert
+
+**Header** =>
+* {url} says
+
+**Delete Payment form** =>
+* Are you sure you want to delete this comment?
+* Cancel button - click closes alert
+* OK button - click closes alert
 
 
