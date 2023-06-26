@@ -40,7 +40,8 @@
 * click redirects to About SplitSmart page
 
 **Signup Form** =>
-* Name
+* First Name
+* Last name
 * Email address
 * Phone number
 * Password
