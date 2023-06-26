@@ -23,7 +23,7 @@
 ## 4. Bills (Partial CRUD)
 
 * Bills get created when a user charges or gets charged an expense.
-* Bills get updated when a user charges or gets charged an expense.
+* Bills get updated when a user charges or gets charged an expense, and when payments are made.
 * Logged in users can view their bills on their Dashboard.
 
 ## 5. Comments (Full CRUD)
