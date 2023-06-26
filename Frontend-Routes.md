@@ -221,7 +221,7 @@
 **Header** =>
 * Edit comment
 
-**Add Payment Form** =>
+**Edit Comment Form** =>
 * Comment - prefilled
 * Cancel button - click closes modal
 * Save button - click closes modal
