@@ -206,7 +206,7 @@
 **Header** =>
 * Settle up
 
-**Add Expense Form** =>
+**Add Payment Form** =>
 * you paid {friend}
   * prefilled if on Friend page
 * Amount
