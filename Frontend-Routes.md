@@ -121,6 +121,7 @@
   * listed chronologically (most recent on the bottom)
   * {name} {month day} {comment}
   * red X - click opens Delete Comment alert
+  * pencil icon ?? - click opens Edit Comment modal
   * text area field to input new comment
   * Post button
 
@@ -212,6 +213,16 @@
 * Amount
   * amount prefilled if positive bill
   * amount disabled if negative bill
+* Cancel button - click closes modal
+* Save button - click closes modal
+
+### Edit Comment modal
+
+**Header** =>
+* Edit comment
+
+**Add Payment Form** =>
+* Comment - prefilled
 * Cancel button - click closes modal
 * Save button - click closes modal
 
