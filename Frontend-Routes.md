@@ -117,7 +117,7 @@
 * Participant information (left)
   * {creator} paid {amount} and owes {amount_due}
   * for each participant: {friend} owes {amount_due}
-* Comments (right)
+* Comments + Comment Form (right)
   * listed chronologically (most recent on the bottom)
   * {name} {month day} {comment}
   * red X - click opens Delete Comment alert
