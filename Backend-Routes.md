@@ -14,12 +14,12 @@
 
 # Friends
 * A logged-in user can create a new friendship.
-  * `POST /api/friendships/:user_id`
+  * `POST /api/friendships`
 * A logged-in user can view a friendship.
   * `GET /api/friendships/:id`
 * A logged-in user can get a list of all their friendships.
   * `GET /api/friendships`
-* A logged-in user can update a friendship status or bill.
+* A logged-in user can update a friendship status.
   * `PUT /api/friendships/:id`
 
 
@@ -42,8 +42,10 @@
 # Payments
 * A logged-in user can create a new payment.
   * `POST /api/payments`
-* A logged-in user can get a list of all their payments.
-  * `GET /api/payments`
+* A logged-in user can get a list of all their sent payments.
+  * `GET /api/payments/sent`
+* A logged-in user can get a list of all their received payments.
+  * `GET /api/payments/received`
 * A logged-in user can delete a payment.
   * `DELETE /api/payments/:id`
 
@@ -52,7 +54,7 @@
   * `POST /api/comments/:expense_id`
 * A logged-in user can get a list of all comments for an expense.
   * `GET /api/comments/:expense_id`
-* A logged-in user can update their comment.
+* A logged-in user can update a comment.
   * `PUT /api/comments/:id`
-* A logged-in user can delete their comment.
+* A logged-in user can delete a comment.
   * `DELETE /api/comments/:id`
