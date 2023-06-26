@@ -172,7 +172,6 @@
 * Send invites and add friends button
 * red X on hover - click closes modal
 
-
 ### Add Expense modal
 
 **Header** =>
@@ -192,7 +191,7 @@
 **Header** =>
 * Edit expense
 
-**Add Expense Form** =>
+**Edit Expense Form** =>
 * With you and: {friends selection} - prefilled
 * Large receipt-img
 * Description - prefilled
@@ -220,16 +219,17 @@
 **Header** =>
 * {url} says
 
-**Delete Expense form** =>
+**Delete Expense Form** =>
 * Are you sure you want to delete this expense? This will completely remove this expense for ALL people involved, not just you.
 * Cancel button - click closes alert
 * OK button - click closes alert
+
 ### Delete Payment alert
 
 **Header** =>
 * {url} says
 
-**Delete Payment form** =>
+**Delete Payment Form** =>
 * Are you sure you want to delete this payment?
 * Cancel button - click closes alert
 * OK button - click closes alert
@@ -239,7 +239,7 @@
 **Header** =>
 * {url} says
 
-**Delete Payment form** =>
+**Delete Comment Form** =>
 * Are you sure you want to delete this comment?
 * Cancel button - click closes alert
 * OK button - click closes alert
