@@ -17,14 +17,16 @@
 
 * Logged in users can add an expense.
 * Logged in users can edit and delete their own expenses (expenses that they added).
-* Logged in users can view their settled and unsettled expenses in the All Expenses Page.
-* Logged in users can view their unsettled expenses in each Friend Page.
+* Logged in users can view their settled and unsettled expenses in the All Expenses Page and in each Friend Page.
 
-## 4. Bills (Partial CRUD)
+## 4. Bills/Payments (Partial CRUD)
 
 * Bills get created when a user charges or gets charged an expense.
 * Bills get updated when a user charges or gets charged an expense, and when payments are made.
 * Logged in users can view their bills on their Dashboard.
+* Logged in users can view their payments in the All Expenses Page and in each Friend Page.
+* Logged in users can make a payment.
+* Logged in users can delete their own payments.
 
 ## 5. Comments (Full CRUD)
 
