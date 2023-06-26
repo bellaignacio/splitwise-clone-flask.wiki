@@ -4,7 +4,7 @@
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a signup form
   * When I'm on the `/signup` page:
-    * I would like to be able to enter my name, email address, and preferred password on a clearly laid out form
+    * I would like to be able to enter my first name, last name, email address, and preferred password on a clearly laid out form
     * I would like the website to log me in upon successful completion of the signup form
   * When I enter invalid data on the signup form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my entries
@@ -55,7 +55,11 @@
 
 * As a logged in user, I want to be able to remove my friend by clicking a button that appears on their Friend Page
   * When I'm on the `/friends/:id` page:
-    * I can click "Remove this friend" to make the friendship inactive
+    * I can click "Remove this friend" to redirect me to the Edit Friend page
+
+* As a logged in user, I want to be able to remove my friend on the Edit Friend page
+  * When I'm on the `/friends/:id/edit` page:
+    * I can click "Delete this friend" to make the friendship inactive
 
 ## Expenses
 
@@ -113,9 +117,7 @@
 * As a logged in user, I want to be able to edit a bill
   * A bill gets updated whenever I charge or get charged an expense, or when an expense gets updated
 
-### Deleting Bills
-
-* As a logged in user, I want to be able to delete a bill
+* As a logged in user, I want to be able to "delete" a bill
   * A bill of positive value gets deleted when it is settled up in its entirety (no partial payments)
   * When I'm on any page (excluding the `/signup` or `/login` pages):
     * I can click "Settle up" to view a Settle Up modal with a clearly laid out form
