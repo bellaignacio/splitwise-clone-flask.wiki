@@ -5,7 +5,7 @@
 | id              | integer    | not null, primary key     |
 | first_name      | string(50) | not null                  |
 | last_name       | string(50) | not null                  |
-| email           | string(50) | not null, indexed, unique |
+| email           | string(50) | not null, unique          |
 | phone_number    | string(10) | unique                    |
 | hashed_password | string(255)| not null                  |
 | created_at      | datetime   | not null                  |
