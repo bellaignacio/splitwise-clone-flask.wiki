@@ -1,52 +1,58 @@
-# Users
+# Authentication
 *  A new user can sign up for an account. After successful registration, a session is established.
-    * `POST /api/users/signup`
+    * `POST /api/auth/signup`
 * An existing user can log in to their account, establishing a session.
-    * `POST /api/users/login`
+    * `POST /api/auth/login`
 * A logged-in user can log out, ending the session.
-    * `POST /api/users/logout`
+    * `POST /api/auth/logout`
+
+# Users
+* A logged-in user can view all users.
+    * `GET /api/users`
+* A logged-in user can view a user.
+    * `GET /api/users/:id`
 
 # Friends
-* A user can create a new friendship.
+* A logged-in user can create a new friendship.
   * `POST /api/friendships/:user_id`
-* A user can view friendship
+* A logged-in user can view a friendship.
   * `GET /api/friendships/:id`
-* A user can get a list of all their friendships.
+* A logged-in user can get a list of all their friendships.
   * `GET /api/friendships`
-* A user can update a friendship status or bill.
+* A logged-in user can update a friendship status or bill.
   * `PUT /api/friendships/:id`
 
 
 # Expenses
-* A user can create a new expense.
+* A logged-in user can create a new expense.
   * `POST /api/expenses`
-* A user can get a list of all their created expenses.
+* A logged-in user can get a list of all their created expenses.
   * `GET /api/expenses`
-* A user can get a list of all their unsettled expenses.
+* A logged-in user can get a list of all their unsettled expenses.
   * `GET /api/expenses/unsettled`
-* A user can get a list of all their settled expenses.
+* A logged-in user can get a list of all their settled expenses.
   * `GET /api/expenses/settled`
-* A user can get an expense's details
+* A logged-in user can get an expense's details.
   * `GET /api/expenses/:id`
-* A user can update an expense.
+* A logged-in user can update an expense.
   * `PUT /api/expenses/:id`
-* A user can delete an expense.
+* A logged-in user can delete an expense.
   * `DELETE /api/expenses/:id`
 
 # Payments
-* A user can create a new payment.
+* A logged-in user can create a new payment.
   * `POST /api/payments`
-* A user can get a list of all their payments.
+* A logged-in user can get a list of all their payments.
   * `GET /api/payments`
-* A user can delete a payment.
+* A logged-in user can delete a payment.
   * `DELETE /api/payments/:id`
 
 # Comments
-* A user can add a comment to an expense.
-  * `POST /api/comments`
-* A user can get a list of all comments for an expense.
+* A logged-in user can add a comment to an expense.
+  * `POST /api/comments/:expense_id`
+* A logged-in user can get a list of all comments for an expense.
   * `GET /api/comments/:expense_id`
-* A user can update their comment.
+* A logged-in user can update their comment.
   * `PUT /api/comments/:id`
-* A user can delete their comment.
+* A logged-in user can delete their comment.
   * `DELETE /api/comments/:id`
