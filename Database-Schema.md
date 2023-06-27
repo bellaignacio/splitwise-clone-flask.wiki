@@ -7,7 +7,7 @@
 | last_name       | string     | not null                  |
 | email           | string     | not null, unique          |
 | phone_number    | string(10) | unique                    |
-| image_url       | string     |
+| image_url       | string     | not null                  |
 | hashed_password | string     | not null                  |
 | created_at      | datetime   | not null                  |
 | updated_at      | datetime   | not null                  |
