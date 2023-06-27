@@ -65,9 +65,9 @@
 
 **Right-Side Summary Bar** =>
 * on All Expenses page
-  * Total Balance (what you are owed or owe in TOTAL, sum up all friendship bills)
+  * Total Balance (what you are owed or owe in TOTAL)
 * on Friend pages
-  * Total Balance (what you are owed or owe by THIS FRIEND, look at friendship row)
+  * Total Balance (what you are owed or owe by THIS FRIEND)
   * Remove this friend button - click redirects to Edit Friend page
 
 **Main Content Header** =>
