@@ -3,11 +3,12 @@
 | column name     | data type  | details                   |
 |-----------------|------------|---------------------------|
 | id              | integer    | not null, primary key     |
-| first_name      | string(50) | not null                  |
-| last_name       | string(50) | not null                  |
-| email           | string(50) | not null, unique          |
+| first_name      | string     | not null                  |
+| last_name       | string     | not null                  |
+| email           | string     | not null, unique          |
 | phone_number    | string(10) | unique                    |
-| hashed_password | string(255)| not null                  |
+| image_url       | string     |
+| hashed_password | string     | not null                  |
 | created_at      | datetime   | not null                  |
 | updated_at      | datetime   | not null                  |
 
@@ -31,7 +32,7 @@
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
-| description  | string(50)| not null              |
+| description  | string    | not null              |
 | amount       | decimal   | not null              |
 | creator_id   | integer   | not null, foreign key |
 | created_at   | datetime  | not null              |
@@ -71,7 +72,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| comment     | string(50)| not null              |
+| comment     | string    | not null              |
 | expense_id  | integer   | not null              |
 | user_id     | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
