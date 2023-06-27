@@ -66,7 +66,7 @@
 ### Creating Expenses
 
 * As a logged in user, I want to be able to add new expenses
-  * When I'm on the `/dashboard`, `/expenses/all`, or `/friends/:id` pages:
+  * When I'm on the `/dashboard`, `/all`, or `/friends/:id` pages:
     * I can click "Add an expense" to view an Add Expense modal with a clearly laid out form
     * I can enter the name(s) of existing friends, a description, and amount
   * When I enter invalid data on the form:
@@ -75,7 +75,7 @@
 ### Viewing Expenses
 
 * As a logged in user, I want to be able to view all of my expenses (settled and unsettled) and payments
-  * When I'm on the `/expenses/all` page:
+  * When I'm on the `/all` page:
     * I can view the ten most recently posted expenses and payments
 
 * As a logged in user, I want to be able to view specific expenses for a friend on their Friend Page
@@ -86,7 +86,7 @@
 ### Updating Expenses
 
 * As a logged in user, I want to be able to update the description and/or amount of an expense
-  * When I'm on the `/expenses/all`, or `/friends/:id` pages:
+  * When I'm on the `/all`, or `/friends/:id` pages:
     * I can click on a unsettled expense to click on "Edit expense", and view an Edit Expense modal with a clearly laid out form
     * I can change the description and/or amount
   * When I enter invalid data on the form:
@@ -95,7 +95,7 @@
 ### Deleting Expenses
 
 * As a logged in user, I want to be able to delete an expense by clicking a button that appears on each expense listing
-  * When I'm on the `/expenses/all`, or `/friends/:id` pages:
+  * When I'm on the `/all`, or `/friends/:id` pages:
     * I can click the red X button to permanently delete an expense
 
 ## Bills
@@ -131,7 +131,7 @@
 ### Creating Comments
 
 * As a logged in user, I want to be able to add comments to an expense
-  * When I'm on the `/expenses/all`, or `/friends/:id` pages:
+  * When I'm on the `/all`, or `/friends/:id` pages:
     * I can click on an expense to enter my comment and click "Post"
   * When I enter invalid data on the form:
     * I would like the website to inform me of the validations I failed to pass, and clear the form
@@ -139,13 +139,13 @@
 ### Viewing Comments
 
 * As a logged in user, I want to be able to view comments of an expense
-  * When I'm on the `/expenses/all`, or `/friends/:id` pages:
+  * When I'm on the `/all`, or `/friends/:id` pages:
     * I can click on an expense to view all of its comments
 
 ### Updating Comments
 
 * As a logged in user, I want to be able to edit my comments of an expense
-  * When I'm on the `/expenses/all`, or `/friends/:id` pages:
+  * When I'm on the `/all`, or `/friends/:id` pages:
     * I can click on an expense to view all of its comments and click the gray pencil button to open an Edit Comment modal with a clearly laid out form
     * I can change the comment
   * When I enter invalid data on the form:
@@ -154,5 +154,5 @@
 ### Deleting Comments
 
 * As a logged in user, I want to be able to delete my comments of an expense
-  * When I'm on the `/expenses/all`, or `/friends/:id` pages:
+  * When I'm on the `/all`, or `/friends/:id` pages:
     * I can click on an expense to view all of its comments and click the red X button to permanently delete a comment
