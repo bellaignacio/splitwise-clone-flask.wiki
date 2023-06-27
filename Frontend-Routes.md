@@ -44,6 +44,7 @@
 * Last name
 * Email address
 * Phone number
+* Image URL
 * Password
 * Sign me up! button - click redirects to Dashboard page
 
