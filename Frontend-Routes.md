@@ -159,7 +159,7 @@
 * Email address of friend
 
 **Edit Friend Form** =>
-* Some of your expenses with this person also involve other third parties. As a result, deleting this friend will not delete those expenses, and they will still be visible from the "All expenses" screen. However, this friend should be removed from your list of friends successfully.
+* If there are unsettled expenses: Some of your expenses with this person also involve other third parties. As a result, deleting this friend will not delete those expenses, and they will still be visible from the "All expenses" screen. However, this friend should be removed from your list of friends successfully.
 * Cancel button - click redirects to Friend page
 * Delete this friend button
 
