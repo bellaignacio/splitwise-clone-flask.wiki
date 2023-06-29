@@ -217,7 +217,7 @@
 * Cancel button - click closes modal
 * Save button - click closes modal
 
-### Edit Comment modal
+### Edit Comment modal (?? how to make this not a modal)
 
 **Header** =>
 * Edit comment
