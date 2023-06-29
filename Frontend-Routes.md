@@ -1,6 +1,6 @@
 ### About SplitSmart (as logged out user) `/`
 
-**Top Header** =>
+**Top Navigation Bar** =>
 * SplitSmart logo and title (most left)
   * click redirects to About SplitSmart page
 * Log in button and Sign up button (most right)
@@ -21,7 +21,7 @@
 
 ### Login `/login`
 
-**Top Header** =>
+**Top Navigation Bar** =>
 * SplitSmart logo and title (most left)
   * click redirects to About SplitSmart page
 * Log in button and Sign up button (most right)
@@ -50,7 +50,7 @@
 
 ### On Every Page (as logged in user)
 
-**Top Header** =>
+**Top Navigation Bar** =>
 * SplitSmart logo and title (most left)
   * click redirects to Dashboard page
 * Profile button and collapsible dropdown menu (most right)
