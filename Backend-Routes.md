@@ -11,6 +11,8 @@
     * `GET /api/users`
 * A logged-in user can view a user.
     * `GET /api/users/:id`
+* A logged-in user can edit their profile.
+    * `PUT /api/users/:id`
 
 # Friends
 * A logged-in user can create a new friendship.
