@@ -18,6 +18,15 @@
   * When I enter invalid data on the login form:
     * I would like the website to inform me of the validations I failed to pass, and clear the form
 
+### Edit Profile
+
+* As a logged in user, I want to edit my account information via a form.
+* When I'm on the `/settings` page:
+  * I can enter a new name on a clearly laid out form.
+  * I can upload a new image to set as my profile picture on the same form.
+* When I enter invalid data on the form:
+  * I want the website to inform me of the validations I failed to pass.
+
 ### Demo User
 
 * As an unregistered and unauthorized user, I would like an easy-to-find and clear button on the `/login` page to allow me to visit the site as a guest without signing up or logging in
