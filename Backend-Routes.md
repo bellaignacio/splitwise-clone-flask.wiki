@@ -1,4 +1,5 @@
-# Authentication
+## Authentication
+
 *  A new user can sign up for an account. After successful registration, a session is established.
     * `POST /api/auth/signup`
 * An existing user can log in to their account, establishing a session.
@@ -6,7 +7,8 @@
 * A logged-in user can log out, ending the session.
     * `POST /api/auth/logout`
 
-# Users
+## Users
+
 * A logged-in user can get a list of all users.
     * `GET /api/users`
 * A logged-in user can view a user.
@@ -14,7 +16,8 @@
 * A logged-in user can edit their profile.
     * `PUT /api/users/:id`
 
-# Friends
+## Friends
+
 * A logged-in user can create a new friendship.
   * `POST /api/friendships`
 * A logged-in user can view a friendship that they're a part of.
@@ -24,8 +27,8 @@
 * A logged-in user can update their friendship's active status.
   * `PUT /api/friendships/:id`
 
+## Expenses
 
-# Expenses
 * A logged-in user can create a new expense.
   * `POST /api/expenses`
 * A logged-in user can view their balance summary.
@@ -43,7 +46,8 @@
 * A logged-in user can delete their expense.
   * `DELETE /api/expenses/:id`
 
-# Payments
+## Payments
+
 * A logged-in user can create a new payment to an active friend that they owe.
   * `POST /api/payments`
 * A logged-in user can get a list of all their sent payments.
@@ -53,7 +57,8 @@
 * A logged-in user can delete their payment.
   * `DELETE /api/payments/:id`
 
-# Comments
+## Comments
+
 * A logged-in user can add a comment to an expense that they're a part of.
   * `POST /api/comments/:expense_id`
 * A logged-in user can get a list of all comments for an expense that they're a part of.
