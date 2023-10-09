@@ -1,1 +1,1 @@
-SplitSmart, a Splitwise clone, is a website for users to keep track of their shared expenses and balances with housemates, trips, groups, friends, and family.
+A Splitwise clone where users can add friends, charge expenses to multiple friends, and settle up IOU’s in minimal payments.
