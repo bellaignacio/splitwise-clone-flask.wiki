@@ -1,3 +1,5 @@
+![SplitSmart Database Schema](https://github.com/bellaignacio/splitwise-clone-flask/assets/82012357/32e99ee8-964e-46b4-9096-64b95a02bd0d)
+
 [Database Schema Diagram](https://dbdiagram.io/d/SplitSmart-Database-Schema-648eae6702bd1c4a5ea89a62)
 
 ## `users`
