@@ -1,3 +1,5 @@
+[Database Schema Diagram](https://dbdiagram.io/d/SplitSmart-Database-Schema-648eae6702bd1c4a5ea89a62)
+
 ## `users`
 
 | column name     | data type  | details                   |
